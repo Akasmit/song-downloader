@@ -4,13 +4,13 @@ import path from "path";
 import fs from "fs";
 import { fileURLToPath } from "url";
 import cors from "cors";
-app.use(cors());
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // ✅ EXPRESS APP DEFINITION (THIS WAS MISSING)
 const app = express();
+app.use(cors());
 app.use(express.json());
 
 // ✅ Serve frontend
